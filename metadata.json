@@ -1,0 +1,6 @@
+{
+  "name": "Wayfare",
+  "description": "Turn pasted long-form articles and research notes into a natural-sounding narrated commute audio playlist with playback speed controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
